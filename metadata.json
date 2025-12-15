@@ -1,0 +1,5 @@
+{
+  "name": "JSON to Markdown Converter",
+  "description": "A modern, tech-styled tool to flatten nested JSON data and convert it into clean Markdown tables.",
+  "requestFramePermissions": []
+}
